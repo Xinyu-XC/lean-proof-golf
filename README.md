@@ -4,6 +4,11 @@ Our harness for the closed-source LLM track of the Lean Refactor Arena. It short
 compile without changing its statement, and the proof must still compile on every toolchain the problem lists. Lean
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
+This is the code of our tech report *Compiler-Guided Lean Proof Golf with Per-Category Recipes and Delta
+Conversations* (Zelin Zhao and Xinyu Guo; competition track of the NeurIPS 2026 Workshop on AI for Verifiable
+Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
+add the license and this notice, and remove the test fixtures (see "Benchmark data").
+
 - **Model:** `anthropic/claude-opus-5.5`, and nothing else. There are no embedding models, rerankers or judges.
 - **Provider:** OpenRouter only. Every call is `POST https://openrouter.ai/api/v1/messages`, OpenRouter's
   Anthropic-compatible Messages endpoint, with the key as a Bearer token. The code has no other model transport.
@@ -109,7 +114,8 @@ python3.13 -m venv .venv && .venv/bin/pip install -r requirements.lock -e .
 cp env.example.sh env.sh            # edit the paths if needed
 source env.sh
 
-# 2. The benchmark: the Arena's Benchmark tab, saved as work/data/benchmark.jsonl
+# 2. The benchmark: the Arena's Benchmark tab (https://huggingface.co/spaces/delta-lab-ai/lean-refactor-arena),
+#    saved as work/data/benchmark.jsonl
 #    (60 problems; the copy we used has md5 026f569d3141806a9b39f2e23593ab15)
 mkdir -p work/data && cp /path/to/benchmark.jsonl work/data/benchmark.jsonl
 
@@ -162,6 +168,13 @@ LRA_WORK=/tmp/rehearsal PREPROCESS_ARGS="--compiles 20" SCHEME_ARGS="--compile-s
 `LRA_WORK` needs its own `data/benchmark.jsonl` (a few rows) and `repos.args`. The compliance gate accepts the local
 URL only with `RMA_ALLOW_TEST_ENDPOINT=1`, and records the run as not submittable.
 
+## Benchmark data
+
+This repository holds no benchmark problems. The 60 problems are published by the Lean Refactor Arena (the Benchmark
+tab of https://huggingface.co/spaces/delta-lab-ai/lean-refactor-arena); they are excerpts of third-party Lean
+projects and stay under those projects' licenses. Download the benchmark there and save it as
+`work/data/benchmark.jsonl` (step 2 above).
+
 ## Tests
 
 No model, network or key is needed:
@@ -170,6 +183,11 @@ No model, network or key is needed:
 python -m unittest tests.test_golf_mix tests.test_reduce_openrouter tests.test_reduce_golf tests.test_reduce_score \
     tests.test_reduce_metering tests.test_reduce_local_search
 ```
+
+Three dry-run tests of the command line (`CliDryRunTests`) read a small benchmark file that is not redistributed
+here, and are skipped without it. To run them, save 15 or more rows of the Arena's benchmark as
+`tests/data/benchmark.jsonl`, and one `{"name", "proof"}` row per problem, with `proof` equal to the row's `src`, as
+`tests/data/original_submission.jsonl`.
 
 ## Layout
 
@@ -188,3 +206,18 @@ python -m unittest tests.test_golf_mix tests.test_reduce_openrouter tests.test_r
 | `rma/reduction/compliance.py` | the `arena-closed` gate |
 | `rma/reduction/lean.py`, `score.py` | compiling, heartbeats, the Arena's scoring formula |
 | `tests/` | unit tests and the fake OpenRouter server |
+
+## Citation
+
+```bibtex
+@misc{zhao2026leangolf,
+  title  = {Compiler-Guided Lean Proof Golf with Per-Category Recipes and Delta Conversations},
+  author = {Zhao, Zelin and Guo, Xinyu},
+  year   = {2026},
+  note   = {Competition track, NeurIPS 2026 Workshop on AI for Verifiable Coding}
+}
+```
+
+## License
+
+MIT; see `LICENSE`. The benchmark problems are not part of this repository and are not covered by this license.

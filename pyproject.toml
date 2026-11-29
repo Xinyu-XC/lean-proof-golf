@@ -7,6 +7,8 @@ name = "rma-reduce"
 version = "0.1.0"
 description = "RMA reduce: compiler-guided Lean 4 proof reduction (Lean Refactor Arena)."
 requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Zelin Zhao"}, {name = "Xinyu Guo"}]
 # certifi: TLS for the HTTP backends; tiktoken: offline prompt-size estimate (falls back to chars/4 if absent).
 dependencies = ["certifi>=2024.2.2", "tiktoken>=0.7"]
 

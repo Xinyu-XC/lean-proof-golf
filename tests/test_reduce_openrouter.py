@@ -253,6 +253,10 @@ class ComplianceTests(unittest.TestCase):
             os.environ.pop(orb.BASE_ENV); os.environ.pop('RMA_ALLOW_TEST_ENDPOINT', None)
 
 
+FIXTURES = all((ROOT/'tests/data'/name).is_file() for name in ('benchmark.jsonl', 'original_submission.jsonl'))
+
+
+@unittest.skipUnless(FIXTURES, 'needs tests/data, which is not redistributed (README.md, "Tests")')
 class CliDryRunTests(FakeServerCase):
     def run_cli(self, *extra, baseline='tests/data/original_submission.jsonl'):
         repos = []
