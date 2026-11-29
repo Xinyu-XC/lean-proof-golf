@@ -9,6 +9,8 @@ Delta Conversations* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen
 Workshop on AI for Verifiable Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
 add the license and this notice, and remove the test fixtures (see "Benchmark data").
 
+The `rma` package builds on Research Math Agents (RMA): https://github.com/sjtuytc/ResearchMathAgent.
+
 - **Model:** `anthropic/claude-opus-5.5`, and nothing else. There are no embedding models, rerankers or judges.
 - **Provider:** OpenRouter only. Every call is `POST https://openrouter.ai/api/v1/messages`, OpenRouter's
   Anthropic-compatible Messages endpoint, with the key as a Bearer token. The code has no other model transport.
