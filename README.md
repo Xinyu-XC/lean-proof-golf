@@ -5,8 +5,8 @@ compile without changing its statement, and the proof must still compile on ever
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
 This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and
-Delta Conversations* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen; competition track of the NeurIPS 2026
-Workshop on AI for Verifiable Coding).
+Delta Conversations* (Xinyu Guo\*, Zelin Zhao\*, Cassie S. Mitchell and Yongxin Chen; \* equal contribution;
+competition track of the NeurIPS 2026 Workshop on AI for Verifiable Coding).
 
 The `rma` package builds on Research Math Agents (RMA; Zhao et al., [arXiv:2605.22875](https://arxiv.org/abs/2605.22875)):
 https://github.com/sjtuytc/ResearchMathAgent.
@@ -224,8 +224,8 @@ The `rma` package builds on RMA:
 
 ```bibtex
 @article{zhao2026rma,
-  title={RMA: an Agentic System for Research-Level Mathematical Problems},
-  author={Zhao, Zelin and Yuan, Bo and Choi, Jaemoo and Chen, Yongxin},
+  title={RMA: Context-Orchestrated Research Math Agents},
+  author={Zhao, Zelin and Yuan, Bo and Zhu, Yuchen and Choi, Jaemoo and Chen, Yongxin},
   journal={arXiv preprint arXiv:2605.22875},
   year={2026}
 }
