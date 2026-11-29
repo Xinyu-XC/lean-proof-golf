@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=63"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rma-reduce"
+version = "0.1.0"
+description = "RMA reduce: compiler-guided Lean 4 proof reduction (Lean Refactor Arena)."
+requires-python = ">=3.10"
+# certifi: TLS for the HTTP backends; tiktoken: offline prompt-size estimate (falls back to chars/4 if absent).
+dependencies = ["certifi>=2024.2.2", "tiktoken>=0.7"]
+
+[project.optional-dependencies]
+# Only for --model claude-* through the Anthropic SDK; the default claude-cli:* backend needs the `claude` CLI instead.
+anthropic = ["anthropic>=0.40"]
+
+[project.scripts]
+rma = "rma.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rma*", "webapp*"]
