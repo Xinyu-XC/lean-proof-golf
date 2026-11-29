@@ -6,8 +6,7 @@ checks every candidate. The model proposes edits, and the scores are computed lo
 
 This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and
 Delta Conversations* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen; competition track of the NeurIPS 2026
-Workshop on AI for Verifiable Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
-add the license and this notice, and remove the test fixtures (see "Benchmark data").
+Workshop on AI for Verifiable Coding).
 
 The `rma` package builds on Research Math Agents (RMA): https://github.com/sjtuytc/ResearchMathAgent.
 
