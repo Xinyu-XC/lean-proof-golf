@@ -5,8 +5,8 @@ compile without changing its statement, and the proof must still compile on ever
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
 This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and
-Delta Conversations* (Zelin Zhao and Xinyu Guo; competition track of the NeurIPS 2026 Workshop on AI for Verifiable
-Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
+Delta Conversations* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen; competition track of the NeurIPS 2026
+Workshop on AI for Verifiable Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
 add the license and this notice, and remove the test fixtures (see "Benchmark data").
 
 - **Model:** `anthropic/claude-opus-5.5`, and nothing else. There are no embedding models, rerankers or judges.
@@ -210,9 +210,9 @@ here, and are skipped without it. To run them, save 15 or more rows of the Arena
 ## Citation
 
 ```bibtex
-@misc{zhao2026leangolf,
+@misc{guo2026leangolf,
   title  = {Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and Delta Conversations},
-  author = {Zhao, Zelin and Guo, Xinyu},
+  author = {Guo, Xinyu and Zhao, Zelin and Mitchell, Cassie S. and Chen, Yongxin},
   year   = {2026},
   note   = {Competition track, NeurIPS 2026 Workshop on AI for Verifiable Coding}
 }
