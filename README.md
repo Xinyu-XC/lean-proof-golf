@@ -4,8 +4,8 @@ Our harness for the closed-source LLM track of the Lean Refactor Arena. It short
 compile without changing its statement, and the proof must still compile on every toolchain the problem lists. Lean
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
-This is the code of our tech report *Compiler-Guided Lean Proof Golf with Per-Category Recipes and Delta
-Conversations* (Zelin Zhao and Xinyu Guo; competition track of the NeurIPS 2026 Workshop on AI for Verifiable
+This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and
+Delta Conversations* (Zelin Zhao and Xinyu Guo; competition track of the NeurIPS 2026 Workshop on AI for Verifiable
 Coding). The tag `arena-submission-2026-11-04` is the archive exactly as it was uploaded to the Arena; later commits
 add the license and this notice, and remove the test fixtures (see "Benchmark data").
 
@@ -211,7 +211,7 @@ here, and are skipped without it. To run them, save 15 or more rows of the Arena
 
 ```bibtex
 @misc{zhao2026leangolf,
-  title  = {Compiler-Guided Lean Proof Golf with Per-Category Recipes and Delta Conversations},
+  title  = {Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and Delta Conversations},
   author = {Zhao, Zelin and Guo, Xinyu},
   year   = {2026},
   note   = {Competition track, NeurIPS 2026 Workshop on AI for Verifiable Coding}
