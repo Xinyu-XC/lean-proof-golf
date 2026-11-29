@@ -8,7 +8,8 @@ This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof 
 Delta Conversations* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen; competition track of the NeurIPS 2026
 Workshop on AI for Verifiable Coding).
 
-The `rma` package builds on Research Math Agents (RMA): https://github.com/sjtuytc/ResearchMathAgent.
+The `rma` package builds on Research Math Agents (RMA; Zhao et al., [arXiv:2605.22875](https://arxiv.org/abs/2605.22875)):
+https://github.com/sjtuytc/ResearchMathAgent.
 
 - **Model:** `anthropic/claude-opus-5.5`, and nothing else. There are no embedding models, rerankers or judges.
 - **Provider:** OpenRouter only. Every call is `POST https://openrouter.ai/api/v1/messages`, OpenRouter's
@@ -216,6 +217,17 @@ here, and are skipped without it. To run them, save 15 or more rows of the Arena
   author = {Guo, Xinyu and Zhao, Zelin and Mitchell, Cassie S. and Chen, Yongxin},
   year   = {2026},
   note   = {Competition track, NeurIPS 2026 Workshop on AI for Verifiable Coding}
+}
+```
+
+The `rma` package builds on RMA:
+
+```bibtex
+@article{zhao2026rma,
+  title={RMA: an Agentic System for Research-Level Mathematical Problems},
+  author={Zhao, Zelin and Yuan, Bo and Choi, Jaemoo and Chen, Yongxin},
+  journal={arXiv preprint arXiv:2605.22875},
+  year={2026}
 }
 ```
 
