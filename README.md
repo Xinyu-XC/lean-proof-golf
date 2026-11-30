@@ -4,8 +4,8 @@ Our harness for the closed-source LLM track of the Lean Refactor Arena. It short
 compile without changing its statement, and the proof must still compile on every toolchain the problem lists. Lean
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
-This is the code of our tech report *Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and
-Delta Conversations* (Xinyu Guo\*, Zelin Zhao\*, Cassie S. Mitchell and Yongxin Chen; \* equal contribution;
+This is the code of our tech report *Why Pay Twice for the Same Context? A Compiler-Guided LLM Harness for Lean
+Proof Golf with Delta Conversations* (Xinyu Guo\*, Zelin Zhao\*, Cassie S. Mitchell and Yongxin Chen; \* equal contribution;
 competition track of the NeurIPS 2026 Workshop on AI for Verifiable Coding).
 
 The `rma` package builds on Research Math Agents (RMA; Zhao et al., [arXiv:2605.22875](https://arxiv.org/abs/2605.22875)):
@@ -213,7 +213,7 @@ here, and are skipped without it. To run them, save 15 or more rows of the Arena
 
 ```bibtex
 @misc{guo2026leangolf,
-  title  = {Compiler-Guided LLM Harness for Lean Proof Golf with Per-Category Recipes and Delta Conversations},
+  title  = {Why Pay Twice for the Same Context? A Compiler-Guided LLM Harness for Lean Proof Golf with Delta Conversations},
   author = {Guo, Xinyu and Zhao, Zelin and Mitchell, Cassie S. and Chen, Yongxin},
   year   = {2026},
   note   = {Competition track, NeurIPS 2026 Workshop on AI for Verifiable Coding}
