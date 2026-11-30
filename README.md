@@ -4,7 +4,7 @@ Our harness for the closed-source LLM track of the Lean Refactor Arena. It short
 compile without changing its statement, and the proof must still compile on every toolchain the problem lists. Lean
 checks every candidate. The model proposes edits, and the scores are computed locally with the Arena's formula.
 
-This is the code of our tech report *UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization* (Xinyu Guo\*, Zelin Zhao\*, Cassie S. Mitchell and Yongxin Chen; \* equal contribution;
+This is the code of our tech report *UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization* (Xinyu Guo, Zelin Zhao, Cassie S. Mitchell and Yongxin Chen;
 competition track of the NeurIPS 2026 Workshop on AI for Verifiable Coding).
 
 The `rma` package builds on Research Math Agents (RMA; Zhao et al., [arXiv:2605.22875](https://arxiv.org/abs/2605.22875)):
